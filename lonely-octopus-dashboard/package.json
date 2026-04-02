@@ -1,0 +1,43 @@
+{
+  "name": "lonely-octopus-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:init": "ts-node --project tsconfig.node.json db/migrate.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "better-sqlite3": "^11.10.0",
+    "googleapis": "^144.0.0",
+    "jose": "^5.9.6",
+    "bcryptjs": "^2.4.3",
+    "papaparse": "^5.4.1",
+    "recharts": "^2.13.3",
+    "react-dropzone": "^14.3.5",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.5",
+    "date-fns": "^4.1.0",
+    "swr": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20.17.10",
+    "@types/papaparse": "^5.3.15",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2",
+    "eslint": "^9",
+    "eslint-config-next": "^15.3.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}

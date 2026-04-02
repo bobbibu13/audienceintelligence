@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe -Command \"winget install OpenJS.NodeJS --version 22.14.0 --silent --accept-source-agreements --accept-package-agreements\")",
+      "Bash(powershell.exe -Command \"winget search OpenJS.NodeJS\")",
+      "Bash(powershell.exe -Command \"winget install OpenJS.NodeJS.22 --silent --accept-source-agreements --accept-package-agreements\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem ''C:\\\\Program Files'' -Name | Select-String -Pattern ''node''\")"
+    ]
+  }
+}
